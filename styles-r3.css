@@ -131,3 +131,9 @@ footer a { color: var(--cyan); text-underline-offset: 3px; }
   .tagline { grid-column: 1 / -1; }
   .language-popover { min-width: 208px; }
 }
+
+/* Release summaries remain secondary to the project description. */
+.project-card .project-update { flex: 0 1 auto; font-size: .91rem; color: var(--muted); border-left: 2px solid rgba(183,121,223,.35); padding-left: 12px; }
+.project-link { max-width: 100%; }
+@media (max-width: 600px) { .nav { flex-wrap: wrap; overflow-x: visible; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .project-link, .link-card, .support-button, .menu-chevron { transition: none; } }
